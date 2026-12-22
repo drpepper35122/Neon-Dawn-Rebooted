@@ -6,6 +6,9 @@ So ranked is restored (not perfectly) but does work in ranked custom matches and
 the only difference in this version is the MMR I do not have the servers code that calculates the MMR for
 each player so this will definitely need work if you want it to feel as close to the real game as possible.
 
+leveling:
+Note: You can level up by playing custom games and terrorist hunt but its not really balanced right now as I'm pretty sure you get a set amount of XP for basically everything right now Ill try and get something figured out and balance it better in the future I don't have Ubisoft's actual numbers so making it 1:1 is gonna take some work. 
+
 You can see others ranks while in the lobby as well when clicking on there profile K.D and win loss works too.
 Over Radmin VPN You see each other's ranks in the app and on each other's player cards. the reason I have it in app is 
 because Im not sure if it will work 100 percent of the time.
