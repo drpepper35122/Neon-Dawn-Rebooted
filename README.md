@@ -1,9 +1,8 @@
-# Ranked-and-Alpha-packs
-This is a project that restores some functionality in an older version of the game rainbow six siege through the throwback launcher. 
-Packs
+#Neon-dawn-rebooted
+Project Neon dawn is an application that brings the old offline version of the game back to life and adds functionality back with quality of life stuff as well!
 
 Ranked (offline):
-So ranked is restored (not perfectly) but does work in ranked custom matches through this application. 
+So ranked is restored (not perfectly) but does work in ranked custom matches and terrorist hunt through this application. 
 the only difference in this version is the MMR I do not have the servers code that calculates the MMR for
 each player so this will definitely need work if you want it to feel as close to the real game as possible.
 
@@ -12,7 +11,7 @@ Over Radmin VPN You see each other's ranks in the app and on each other's player
 because Im not sure if it will work 100 percent of the time.
 
 Alpha pack:
-alpha packs have returned You can either add as many as you choose or unlock them by playing Terrorist hunt or custom games with friends or even ranked.
+alpha packs have returned You can either add as many as you choose or unlock them by playing Terrorist hunt or custom games with friends or even ranked also buying them with renown works.
 The pack odds use the real Alpha Pack rarity odds (Kind of) this is just rough guesses from research and so is the amount of renown you get for duplicates. 
 Now I will say there are alot of items like ranked charms and stuff that have gotten mixed in 
 there are things in there that really are not suppose to be so that will probably need work as well if you want a 1:1 to the actual game.
@@ -29,9 +28,15 @@ Open the app at the main menu once each time the game starts, before joining a l
 Back up your save file!
 Your progress is saved on your PC in %LOCALAPPDATA%\AlphaPacks.
 
+In game lobby:
+the in game lobby will work through Radmin vpn (you will need to be in the same VPN sever thingy) now so inviting friends and accepting invites works in the game and starting a custom game or
+Terrorist hunt with the coop button will automatically drag both of the players into the match together same for custom games to. 
 
+More:
+there is probably stuff that I'm gonna forget to mention but there's alot here to unpack. if you download it have fun! feedback would be appreciated and if 
+you would like to see it in other seasons maybe I can look into doing that as well.
 
-
+Screenshots:
 <img width="1920" height="1080" alt="alpha pack screen" src="https://github.com/user-attachments/assets/96b6b3ec-35cd-4093-afe6-fd4da52dca6e" />
 <img width="1920" height="1080" alt="ranked and xp pic" src="https://github.com/user-attachments/assets/2d550f43-4d3d-4273-8cd2-1f766829fee7" />
 <img width="1920" height="1080" alt="alpha pack wheel pic" src="https://github.com/user-attachments/assets/1586d17d-1265-4d52-8d6e-18d3c41c43db" />
