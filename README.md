@@ -28,3 +28,11 @@ Start the game
 Open the app at the main menu once each time the game starts, before joining a lobby.
 Back up your save file!
 Your progress is saved on your PC in %LOCALAPPDATA%\AlphaPacks.
+
+
+
+
+<img width="1920" height="1080" alt="alpha pack screen" src="https://github.com/user-attachments/assets/96b6b3ec-35cd-4093-afe6-fd4da52dca6e" />
+<img width="1920" height="1080" alt="ranked and xp pic" src="https://github.com/user-attachments/assets/2d550f43-4d3d-4273-8cd2-1f766829fee7" />
+<img width="1920" height="1080" alt="alpha pack wheel pic" src="https://github.com/user-attachments/assets/1586d17d-1265-4d52-8d6e-18d3c41c43db" />
+<img width="1920" height="1080" alt="main menu picture" src="https://github.com/user-attachments/assets/e902793d-7242-4ffc-827b-46bbd53266b7" />
