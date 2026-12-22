@@ -36,3 +36,5 @@ Your progress is saved on your PC in %LOCALAPPDATA%\AlphaPacks.
 <img width="1920" height="1080" alt="ranked and xp pic" src="https://github.com/user-attachments/assets/2d550f43-4d3d-4273-8cd2-1f766829fee7" />
 <img width="1920" height="1080" alt="alpha pack wheel pic" src="https://github.com/user-attachments/assets/1586d17d-1265-4d52-8d6e-18d3c41c43db" />
 <img width="1920" height="1080" alt="main menu picture" src="https://github.com/user-attachments/assets/e902793d-7242-4ffc-827b-46bbd53266b7" />
+<img width="1783" height="902" alt="its own in game UI for inviting" src="https://github.com/user-attachments/assets/1bc6394a-70bf-4795-9564-01c386a8137b" />
+<img width="841" height="789" alt="what the app looks like" src="https://github.com/user-attachments/assets/a27e99d7-6ef1-4d6a-bea7-b46710d3b733" />
